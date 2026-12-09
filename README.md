@@ -20,7 +20,7 @@ Students (book and manage sessions); Library and facilities staff (maintain room
 
 ## Key Benefits
 
-- Fewer wasted trips
+-  Fewer wasted trips: live availability and automatic no-show release show only rooms that are really free.
 - Better room utilisation (no-show release)
 - Data for planning (usage summaries)
 
