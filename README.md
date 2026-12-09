@@ -13,3 +13,17 @@ Students reserve study rooms through informal methods such as walk-ins and paper
 - **Conflict prevention:** Reject overlapping bookings automatically.
 - **Confirmations and no-show release:** Send a booking confirmation and release the room after a short grace period if nobody checks in.
 - **Staff overview:** Give staff a dashboard to manage rooms and review usage summaries.
+
+## Target Users
+
+Students (book and manage sessions); Library and facilities staff (maintain rooms, review usage); IT administrators (campus sign-in and access).
+
+## Key Benefits
+
+- Fewer wasted trips
+- Better room utilisation (no-show release)
+- Data for planning (usage summaries)
+
+---
+
+*Team and ownership details: see [team-contributions.md](team-contributions.md).*
