@@ -16,11 +16,13 @@ Students reserve study rooms through informal methods such as walk-ins and paper
 
 ## Target Users
 
-Students (book and manage sessions); Library and facilities staff (maintain rooms, review usage); IT administrators (campus sign-in and access).
+- **Students:** book and manage study sessions
+- **Library and facilities staff:** maintain rooms and review usage
+- **IT administrators:** manage campus sign-in and access
 
 ## Key Benefits
 
--  Fewer wasted trips: live availability and automatic no-show release show only rooms that are really free.
+- Fewer wasted trips: live availability and automatic no-show release show only rooms that are really free.
 - Better room utilisation (no-show release)
 - Data for planning (usage summaries)
 
